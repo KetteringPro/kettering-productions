@@ -17,7 +17,7 @@ export default function CTAButtons() {
       }}
     >
       <Link
-        href="/from-chaos-to-clarity"
+        href="/itll-be-fine"
         style={{
           display: "inline-block",
           backgroundColor: "#fecdd3",

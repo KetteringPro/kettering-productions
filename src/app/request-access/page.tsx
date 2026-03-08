@@ -64,7 +64,7 @@ export default function RequestAccessPage() {
             Access requests are typically reviewed within 24-48 hours.
           </p>
           <Link
-            href="/from-chaos-to-clarity"
+            href="/itll-be-fine"
             style={{
               display: "inline-block",
               marginTop: "1.5rem",
@@ -329,7 +329,7 @@ export default function RequestAccessPage() {
 
         <div style={{ marginTop: "1rem", textAlign: "center" }}>
           <Link
-            href="/from-chaos-to-clarity"
+            href="/itll-be-fine"
             style={{
               fontSize: "0.8rem",
               color: "#9ca3af",

@@ -2,12 +2,33 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata = {
-  title: "It'll Be Fine. | Kettering Productions",
-  description: "Bad Ideas. Bigger Adventures. An 8-season series based on a true story.",
+  title: "Kettering Productions",
+  description: "Same universe. Different vessels. Three original series from Kettering Productions LLC.",
   icons: {
     icon: "/favicon.ico",
   },
 };
+
+const pillars = [
+  {
+    title: "It'll Be Fine.",
+    genre: "8-Season Scripted Dramedy",
+    hook: "Bad Ideas. Bigger Adventures.",
+    href: "/itll-be-fine",
+  },
+  {
+    title: "Tangled Waters",
+    genre: "4-Season Scripted Mystery Dramedy",
+    hook: "What happens at sea… doesn't always come back.",
+    href: "/tangled-waters",
+  },
+  {
+    title: "WTF Just Happened",
+    genre: "Four-Book Fiction Series",
+    hook: "Fiction. Loosely. Don't ask questions.",
+    href: "/wtf-just-happened",
+  },
+];
 
 export default function Home() {
   return (
@@ -22,15 +43,12 @@ export default function Home() {
         padding: "clamp(1.5rem, 4vw, 2.5rem)",
       }}
     >
-      {/* ============================================ */}
-      {/* SCROLL BEAT 1: THE HOOK (Above the fold)    */}
-      {/* ============================================ */}
-      
       {/* Logo */}
       <header
         style={{
           marginTop: "clamp(0.5rem, 2vh, 1rem)",
-          marginBottom: "clamp(1rem, 3vh, 1.5rem)",
+          marginBottom: "clamp(1.5rem, 4vh, 2.5rem)",
+          textAlign: "center",
         }}
       >
         <Link href="/" style={{ display: "inline-flex", alignItems: "center" }}>
@@ -43,319 +61,123 @@ export default function Home() {
             style={{ display: "block" }}
           />
         </Link>
-      </header>
-
-      {/* Hero Section */}
-      <section
-        style={{
-          maxWidth: "750px",
-          textAlign: "center",
-          marginBottom: "1.5rem",
-        }}
-      >
-        <h1
-          style={{
-            fontSize: "clamp(2rem, 6vw, 3.2rem)",
-            fontWeight: 600,
-            color: "#fecdd3",
-            letterSpacing: "0.06em",
-            marginBottom: "0.4rem",
-            textShadow: "0 2px 8px rgba(0,0,0,0.8)",
-          }}
-        >
-          {"It'll Be Fine."}
-        </h1>
-        
         <p
           style={{
-            fontSize: "clamp(1.1rem, 2.8vw, 1.4rem)",
-            color: "#e5e7eb",
+            fontSize: "clamp(0.95rem, 2.2vw, 1.1rem)",
+            color: "#9ca3af",
             fontStyle: "italic",
-            fontWeight: 500,
-            marginBottom: "0.5rem",
+            marginTop: "0.75rem",
             letterSpacing: "0.04em",
           }}
         >
-          Bad Ideas. Bigger Adventures.
+          Same universe. Different vessels.
         </p>
-        
-        <p
-          style={{
-            fontSize: "clamp(0.85rem, 1.8vw, 0.95rem)",
-            color: "#9ca3af",
-            fontStyle: "italic",
-            marginBottom: "1.5rem",
-          }}
-        >
-          {"One woman's true story. Unfiltered."}
-        </p>
+      </header>
 
-        <p
-          style={{
-            fontSize: "clamp(0.9rem, 2.2vw, 1.05rem)",
-            lineHeight: 1.7,
-            color: "#fecdd3",
-            fontStyle: "italic",
-            fontWeight: 500,
-            marginBottom: "1rem",
-          }}
-        >
-          Everything below actually happened.<br />
-          Every escalation is documented.
-        </p>
-        
-        <p
-          style={{
-            fontSize: "clamp(1rem, 2.4vw, 1.15rem)",
-            lineHeight: 1.8,
-            color: "#e5e7eb",
-            fontWeight: 500,
-          }}
-        >
-          Connection built through FaceTime.<br />
-          Story views as surveillance.<br />
-          Leaving someone on unread as a power move.
-        </p>
-      </section>
-
-      {/* ============================================ */}
-      {/* PRIMARY CTA - Trust Moment (Above Image)    */}
-      {/* ============================================ */}
+      {/* Cinematic image strip — full bleed */}
       <div
         style={{
-          display: "flex",
-          flexWrap: "wrap",
-          justifyContent: "center",
-          gap: "0.75rem",
-          marginBottom: "2rem",
-          maxWidth: "700px",
-          width: "100%",
-        }}
-      >
-        <Link
-          href="/from-chaos-to-clarity"
-          style={{
-            display: "inline-block",
-            padding: "0.6rem 1.25rem",
-            backgroundColor: "#fecdd3",
-            color: "#1f2937",
-            fontSize: "clamp(0.85rem, 1.8vw, 0.95rem)",
-            fontWeight: 600,
-            textDecoration: "none",
-            borderRadius: "6px",
-            whiteSpace: "nowrap",
-          }}
-        >
-          Series Overview
-        </Link>
-        <a
-          href="/Itll_Be_Fine_Pitch.pdf"
-          target="_blank"
-          rel="noopener noreferrer"
-          style={{
-            display: "inline-block",
-            padding: "0.6rem 1.25rem",
-            backgroundColor: "transparent",
-            border: "2px solid #fecdd3",
-            color: "#fecdd3",
-            fontSize: "clamp(0.85rem, 1.8vw, 0.95rem)",
-            fontWeight: 500,
-            textDecoration: "none",
-            borderRadius: "6px",
-            whiteSpace: "nowrap",
-          }}
-        >
-          One-Sheet (PDF)
-        </a>
-        <Link
-          href="/about"
-          style={{
-            display: "inline-block",
-            padding: "0.6rem 1.25rem",
-            backgroundColor: "transparent",
-            border: "2px solid #9ca3af",
-            color: "#9ca3af",
-            fontSize: "clamp(0.85rem, 1.8vw, 0.95rem)",
-            fontWeight: 500,
-            textDecoration: "none",
-            borderRadius: "6px",
-            whiteSpace: "nowrap",
-          }}
-        >
-          About the Creator
-        </Link>
-      </div>
-
-      {/* Hero Image - Visual Reset */}
-      <div
-        style={{
-          maxWidth: "850px",
-          width: "100%",
+          alignSelf: "stretch",
+          height: "220px",
+          overflow: "hidden",
           marginBottom: "2.5rem",
+          marginLeft: "calc(-1 * clamp(1.5rem, 4vw, 2.5rem))",
+          marginRight: "calc(-1 * clamp(1.5rem, 4vw, 2.5rem))",
+          position: "relative",
         }}
       >
-        <Image
+        <img
           src="/images/marina-hero2.jpg"
-          alt="Waterfront bar at night"
-          width={1200}
-          height={675}
+          alt=""
+          aria-hidden="true"
           style={{
-            borderRadius: "12px",
-            objectFit: "cover",
             width: "100%",
-            height: "auto",
+            height: "100%",
+            objectFit: "cover",
+            objectPosition: "center 60%",
             display: "block",
+          }}
+        />
+        {/* Fade-to-dark overlay */}
+        <div
+          style={{
+            position: "absolute",
+            inset: 0,
+            background: "linear-gradient(to bottom, transparent 60%, #0a0a0f 100%)",
           }}
         />
       </div>
 
-      {/* ============================================ */}
-      {/* SCROLL BEAT 2: THE SCOPE (Second scroll)    */}
-      {/* ============================================ */}
-      
+      {/* 3 Pillar Tiles */}
       <section
         style={{
-          maxWidth: "720px",
-          marginBottom: "2.5rem",
-          textAlign: "left",
-          padding: "0 1rem",
+          width: "100%",
+          maxWidth: "900px",
+          display: "grid",
+          gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))",
+          gap: "1.5rem",
+          marginBottom: "3rem",
         }}
       >
-        <p
-          style={{
-            fontSize: "clamp(1rem, 2.4vw, 1.15rem)",
-            lineHeight: 1.75,
-            color: "#d1d5db",
-            marginBottom: "1.5rem",
-          }}
-        >
-          {"It'll Be Fine. is an eight-season series based on the true story of a 50-year-old tech consultant caught in a two-year \"just friends\" situationship that refused to end."}
-        </p>
-        
-        <ul
-          style={{
-            listStyle: "none",
-            padding: 0,
-            margin: "0 0 1.5rem 0",
-            fontSize: "clamp(1rem, 2.4vw, 1.15rem)",
-            lineHeight: 2,
-            color: "#d1d5db",
-          }}
-        >
-          <li>It begins on a yacht.</li>
-          <li>Escalates through swinger parties, social-media warfare, and strategic silence.</li>
-          <li>Detonates with law enforcement involvement.</li>
-        </ul>
-        
-        <p
-          style={{
-            fontSize: "clamp(1.05rem, 2.5vw, 1.2rem)",
-            lineHeight: 1.7,
-            color: "#e5e7eb",
-            fontWeight: 500,
-          }}
-        >
-          What comes after?<br />
-          An empire built from the wreckage.
-        </p>
+        {pillars.map((pillar) => (
+          <Link
+            key={pillar.href}
+            href={pillar.href}
+            className="pillar-tile"
+            style={{
+              display: "block",
+              textDecoration: "none",
+              padding: "2rem 1.5rem",
+              border: "1px solid",
+              borderRadius: "12px",
+              background: "linear-gradient(145deg, rgba(15,23,42,0.9), rgba(9,9,11,0.9))",
+            }}
+          >
+            <h2
+              style={{
+                fontSize: "clamp(1.3rem, 3vw, 1.6rem)",
+                fontWeight: 600,
+                color: "#fecdd3",
+                marginBottom: "0.4rem",
+                letterSpacing: "0.03em",
+              }}
+            >
+              {pillar.title}
+            </h2>
+            <p
+              style={{
+                fontSize: "0.8rem",
+                color: "#6b7280",
+                textTransform: "uppercase",
+                letterSpacing: "0.1em",
+                marginBottom: "0.75rem",
+              }}
+            >
+              {pillar.genre}
+            </p>
+            <p
+              style={{
+                fontSize: "clamp(0.95rem, 2vw, 1.05rem)",
+                color: "#d1d5db",
+                fontStyle: "italic",
+                lineHeight: 1.6,
+                marginBottom: "1.25rem",
+              }}
+            >
+              {pillar.hook}
+            </p>
+            <span
+              style={{
+                fontSize: "0.85rem",
+                color: "#fecdd3",
+                letterSpacing: "0.05em",
+              }}
+            >
+              Explore →
+            </span>
+          </Link>
+        ))}
       </section>
-
-      {/* ============================================ */}
-      {/* SCROLL BEAT 3: THE EMOTIONAL BUTTON         */}
-      {/* ============================================ */}
-      
-      <section
-        style={{
-          maxWidth: "650px",
-          marginBottom: "1.5rem",
-          textAlign: "center",
-        }}
-      >
-        <p
-          style={{
-            fontSize: "clamp(1rem, 2.4vw, 1.1rem)",
-            lineHeight: 1.7,
-            color: "#d1d5db",
-            marginBottom: "1.25rem",
-          }}
-        >
-          No matter what the universe throws at her, Roxy keeps moving forward.
-        </p>
-        
-        <div
-          style={{
-            fontSize: "clamp(1rem, 2.4vw, 1.1rem)",
-            lineHeight: 2.2,
-            color: "#d1d5db",
-            marginBottom: "1rem",
-          }}
-        >
-          <p style={{ margin: "0 0 0.25rem 0" }}>Double-date ambush at the marina?</p>
-          <p style={{ margin: "0 0 0.75rem 0", color: "#fecdd3", fontStyle: "italic" }}>{'"Two new friends."'}</p>
-          <p style={{ margin: "0 0 0.25rem 0" }}>Criminal charges?</p>
-          <p style={{ margin: "0", color: "#fecdd3", fontStyle: "italic" }}>{'"Hot prosecutor."'}</p>
-        </div>
-        
-        <p
-          style={{
-            fontSize: "clamp(1.2rem, 3vw, 1.5rem)",
-            color: "#fecdd3",
-            fontWeight: 600,
-            fontStyle: "italic",
-            marginTop: "1.25rem",
-          }}
-        >
-          {"It'll be fine."}
-        </p>
-      </section>
-
-      {/* ============================================ */}
-      {/* SECONDARY CTA - After Mantra (Single Button)*/}
-      {/* ============================================ */}
-      <div style={{ marginBottom: "2rem" }}>
-        <Link
-          href="/from-chaos-to-clarity"
-          style={{
-            display: "inline-block",
-            padding: "0.75rem 2rem",
-            backgroundColor: "transparent",
-            border: "2px solid #fecdd3",
-            color: "#fecdd3",
-            fontSize: "clamp(0.9rem, 2vw, 1rem)",
-            fontWeight: 500,
-            textDecoration: "none",
-            borderRadius: "6px",
-            transition: "all 0.2s ease",
-          }}
-        >
-          View Series Overview
-        </Link>
-      </div>
-
-      {/* Audience Line */}
-      <p
-        style={{
-          fontSize: "clamp(0.95rem, 2.2vw, 1.1rem)",
-          color: "#9ca3af",
-          fontWeight: 500,
-          marginBottom: "1.5rem",
-          textAlign: "center",
-        }}
-      >
-        Sharp, funny, and made for women who have lived a few lives.
-      </p>
-
-      {/* Book Development Note */}
-      <p
-        style={{
-          fontSize: "clamp(0.8rem, 1.6vw, 0.9rem)",
-          color: "#6b7280",
-          marginBottom: "2rem",
-          fontStyle: "italic",
-        }}
-      >
-        Book series in development
-      </p>
 
       {/* Footer */}
       <footer
@@ -368,30 +190,6 @@ export default function Home() {
           lineHeight: 1.8,
         }}
       >
-        <div style={{ marginBottom: "0.75rem" }}>
-          <Link
-            href="/from-chaos-to-clarity"
-            style={{ color: "#9ca3af", textDecoration: "none" }}
-          >
-            Series Overview
-          </Link>
-          {" · "}
-          <a
-            href="/Itll_Be_Fine_Pitch.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            style={{ color: "#9ca3af", textDecoration: "none" }}
-          >
-            One-Sheet
-          </a>
-          {" · "}
-          <Link
-            href="/about"
-            style={{ color: "#9ca3af", textDecoration: "none" }}
-          >
-            About
-          </Link>
-        </div>
         © 2026 <span style={{ color: "#fecdd3" }}>Kettering Productions LLC</span> · All Rights Reserved
         <br />
         <a

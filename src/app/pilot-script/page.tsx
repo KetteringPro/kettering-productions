@@ -157,7 +157,7 @@ export default function PilotScriptPage() {
           </p>
 
           <Link
-            href="/from-chaos-to-clarity"
+            href="/itll-be-fine"
             style={{
               display: "inline-block",
               marginTop: "1rem",
@@ -278,7 +278,7 @@ export default function PilotScriptPage() {
               height: "80vh",
               border: "none",
             }}
-            title="From Chaos to Clarity - Pilot Script"
+            title="It'll Be Fine - Pilot Script"
           />
         </div>
 
@@ -320,7 +320,7 @@ export default function PilotScriptPage() {
         {/* Footer nav */}
         <div style={{ marginTop: "1.5rem", textAlign: "center" }}>
           <Link
-            href="/from-chaos-to-clarity"
+            href="/itll-be-fine"
             style={{
               fontSize: "0.8rem",
               color: "#9ca3af",

@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export const metadata = {
   title: "About Christy Kettering | Kettering Productions",
-  description: "Writer, creator, and star of From Chaos to Clarity. Entrepreneur, IT consultant, and storyteller bringing authentic middle-aged women's experiences to the screen.",
+  description: "Writer, creator, and star of It'll Be Fine. Entrepreneur, IT consultant, and storyteller bringing authentic middle-aged women's experiences to the screen.",
   icons: {
     icon: "/favicon.ico",
   },
@@ -70,7 +70,7 @@ export default function About() {
           >
             <Image
               src="/images/Kettering-0394.jpg"
-              alt="Christy Kettering - Creator of From Chaos to Clarity"
+              alt="Christy Kettering - Creator of It'll Be Fine"
               width={600}
               height={800}
               style={{
@@ -110,7 +110,7 @@ export default function About() {
             }}
           >
             <p style={{ marginBottom: "1.5rem" }}>
-              I'm the founder of <strong style={{ color: "#fecdd3" }}>Kettering Productions LLC</strong> and the creator behind <em>From Chaos to Clarity</em>—a 7-season scripted dramedy series that I wrote, and yes, I'm starring in it too. Because when you've lived the chaos, you know exactly how to tell the story.
+              I'm the founder of <strong style={{ color: "#fecdd3" }}>Kettering Productions LLC</strong> and the creator behind <em>It&apos;ll Be Fine</em>—an 8-season scripted dramedy series that I wrote, and yes, I'm starring in it too. Because when you've lived it, you know exactly how to tell the story.
             </p>
 
             <p style={{ marginBottom: "1.5rem" }}>
@@ -118,7 +118,7 @@ export default function About() {
             </p>
 
             <p style={{ marginBottom: "1.5rem" }}>
-              <em>From Chaos to Clarity</em> isn't just about romance. It's about recognizing when you're settling for someone who can't match your vision, and finding the courage to choose differently. It's sharp, funny, and made for women who've lived a few lives—women who know that consequences, not wisdom, often drive the best changes.
+              <em>It&apos;ll Be Fine</em> isn't just about romance. It's about recognizing when you're settling for someone who can't match your vision, and finding the courage to choose differently. It's sharp, funny, and made for women who've lived a few lives—women who know that consequences, not wisdom, often drive the best changes.
             </p>
           </div>
         </section>
@@ -186,7 +186,7 @@ export default function About() {
             </p>
 
             <p style={{ marginBottom: "1.5rem" }}>
-              The show mirrors my professional tagline: <em>from chaos to clarity</em>. Seasons 1-5 focus on the relationship chaos with Ryder. Season 6 pivots to empire-building with my business ventures, and Ethan enters at the very end. Season 7 is the Ethan season—a partner who actually supports my vision, champions my success, and gets out of the way while I build my empire.
+              <em>It&apos;ll Be Fine</em> spans eight seasons. Seasons 1-5 follow the relationship with Ryder. Season 6 is the point of no return. Season 7 is the pivot. Season 8 is the empire—a partner who actually supports my vision, champions my success, and gets out of the way while I build it.
             </p>
 
             <p style={{ marginBottom: "1.5rem" }}>
@@ -305,7 +305,7 @@ export default function About() {
               margin: "0 auto 2rem",
             }}
           >
-            Interested in learning more about <em>From Chaos to Clarity</em>? Want to see the full pitch materials? Let's connect.
+            Interested in learning more about <em>It&apos;ll Be Fine</em> or any of the Kettering Productions projects? Want to see the full pitch materials? Let&apos;s connect.
           </p>
           <a
             href="mailto:info@ketteringproductions.com"

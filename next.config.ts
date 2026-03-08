@@ -9,6 +9,11 @@ const nextConfig: NextConfig = {
         destination: '/request-access',
         permanent: false,
       },
+      {
+        source: '/from-chaos-to-clarity',
+        destination: '/itll-be-fine',
+        permanent: true,
+      },
     ]
   },
 };
