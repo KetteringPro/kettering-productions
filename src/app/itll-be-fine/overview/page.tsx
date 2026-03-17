@@ -64,11 +64,20 @@ const seasons = [
   },
   {
     id: "S8",
-    title: "S8 – The Empire<br />(The Finale)",
+    title: "S8 – The Empire",
     description:
-      "The season opens with the SAME WORDS as the Pilot—full circle. Flashbacks reveal what built Roxy: chaotic childhood, loss, relentless forward motion. THE TWIST: She doesn't end up with the guy. She ends up with the EMPIRE.",
-    mantra: "The words that once felt like denial now sound like prophecy. It was never about the situation. It was about her.",
-    cliffhanger: "Ending: Despite the chaos, Roxy lands on top. She always does. It'll be fine.",
+      "The season opens with the SAME WORDS as the Pilot—full circle. Flashbacks reveal what built Roxy: chaotic childhood, loss, relentless forward motion. She builds the empire first — the part that makes the final outcome possible.",
+    mantra: "What looks like the ending isn't the end. The empire was never the endgame. It was the prerequisite.",
+    cliffhanger: "Ending: Despite the chaos, Roxy lands on top. She always does. It looks like the ending. It isn't.",
+  },
+  {
+    id: "S9",
+    title: "S9 – The Finale (Coming Soon)",
+    description:
+      "What looked finished… wasn't. Some endings don't hold.",
+    mantra: "Some stories refuse to stay over.",
+    cliffhanger: "You thought you knew how this ended.",
+    comingSoon: true,
   },
 ];
 
@@ -84,13 +93,13 @@ function SeasonCard({ season }: { season: typeof seasons[0] }) {
         padding: "1rem 1.1rem",
         background: "linear-gradient(145deg, rgba(15,23,42,0.98), rgba(9,9,11,0.98))",
         border:
-          season.id === "S8"
+          season.id === "S9"
             ? "1px solid rgba(254,205,211,0.4)"
             : season.id === "S6"
             ? "1px solid rgba(254,205,211,0.25)"
             : "1px solid rgba(148,163,253,0.16)",
         boxShadow:
-          season.id === "S8"
+          season.id === "S9"
             ? "0 14px 32px rgba(254,205,211,0.15)"
             : season.id === "S6"
             ? "0 14px 32px rgba(254,205,211,0.08)"
@@ -204,7 +213,7 @@ function SeasonCard({ season }: { season: typeof seasons[0] }) {
           margin: 0,
           marginTop: "auto",
           fontSize: "0.78rem",
-          color: season.id === "S8" ? "#fecdd3" : "#9ca3af",
+          color: season.id === "S9" ? "#fecdd3" : "#9ca3af",
           fontStyle: "italic",
           lineHeight: 1.4,
           display: "-webkit-box",
@@ -300,7 +309,7 @@ export default function SeriesOverviewPage() {
             color: "#d1d5db",
           }}
         >
-          Building connection through FaceTime. Story views as surveillance. Leaving someone on unread as a power move. An eight-season series based on the true story of a 50-year-old tech consultant caught in a two-year "just friends" situationship—from the yacht where it started to the swinger parties for entertainment to the SWAT team that ended it. And an empire built from the wreckage.
+          Building connection through FaceTime. Story views as surveillance. Leaving someone on unread as a power move. A nine-season series based on the true story of a 50-year-old tech consultant caught in a two-year "just friends" situationship—from the yacht where it started to the SWAT team that ended it. When the chaos clears, she walks away and builds something real. It looks like the ending. It isn't.
         </p>
 
         {/* CTA Buttons */}

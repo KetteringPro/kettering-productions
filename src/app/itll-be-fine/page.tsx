@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export const metadata = {
   title: "It'll Be Fine. | Kettering Productions",
-  description: "Bad Ideas. Bigger Adventures. An 8-season series based on a true story.",
+  description: "Bad Ideas. Bigger Adventures. An 9-season series based on a true story.",
   icons: {
     icon: "/favicon.ico",
   },
@@ -241,7 +241,7 @@ export default function ItllBefinePage() {
             marginBottom: "1.5rem",
           }}
         >
-          {"It'll Be Fine. is an eight-season series based on the true story of a 50-year-old tech consultant caught in a two-year \"just friends\" situationship that refused to end."}
+          {"It'll Be Fine. is a nine-season series based on the true story of a 50-year-old tech consultant caught in a two-year \"just friends\" situationship that refused to end."}
         </p>
 
         <ul
@@ -271,6 +271,17 @@ export default function ItllBefinePage() {
           An empire built from the wreckage.
         </p>
       </section>
+
+      <hr
+        style={{
+          border: "none",
+          borderTop: "1px solid rgba(255,255,255,0.35)",
+          maxWidth: "720px",
+          width: "100%",
+          margin: "2rem auto",
+          padding: "0 1rem",
+        }}
+      />
 
       {/* Mantra Section */}
       <section
