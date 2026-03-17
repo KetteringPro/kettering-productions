@@ -278,11 +278,49 @@ export default function TangledWatersPage() {
               color: "#d1d5db",
             }}
           >
+            <li>Season 1 pilot script — complete</li>
             <li>All 4 seasons fully outlined</li>
             <li>Complete character bibles</li>
             <li>Full episode structures</li>
             <li>Companion series to <em>It&apos;ll Be Fine</em> — cross-IP extensions built in</li>
           </ul>
+        </section>
+
+        {/* Pilot Script CTA */}
+        <section
+          style={{
+            maxWidth: "720px",
+            margin: "0 auto 3rem",
+            padding: "0 1rem",
+          }}
+        >
+          <Link
+            href="/tangled-waters/pilot-script"
+            style={{
+              display: "inline-block",
+              padding: "0.75rem 1.5rem",
+              backgroundColor: "#fecdd3",
+              color: "#020817",
+              fontWeight: 600,
+              fontSize: "0.85rem",
+              letterSpacing: "0.05em",
+              textTransform: "uppercase",
+              textDecoration: "none",
+              borderRadius: "0.5rem",
+            }}
+          >
+            Read the Pilot Script
+          </Link>
+          <p
+            style={{
+              fontSize: "0.75rem",
+              color: "#6b7280",
+              fontStyle: "italic",
+              marginTop: "0.75rem",
+            }}
+          >
+            Industry access granted selectively due to ongoing legal sensitivity.
+          </p>
         </section>
 
         {/* Footer */}
