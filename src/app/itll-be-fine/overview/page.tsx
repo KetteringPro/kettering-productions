@@ -8,75 +8,74 @@ const seasons = [
     id: "S1",
     title: "S1 – The Beginning<br />(Aug–Sep 2023)",
     description:
-      "A Vanilla Ice concert leads to a yacht, a swinger party, and a meddling marina neighbor whose lies sabotage what could've been love. The chemistry is undeniable; the betrayal, unforgettable.",
+      "A Vanilla Ice concert leads to a yacht invitation from a silver-bearded stranger who seems equal parts charming, reckless, and impossible to read. The chemistry is immediate. The fallout lasts years.",
     mantra: "Everyone has doubts. Roxy doesn't. It'll be fine.",
-    cliffhanger:
-      "Cliffhanger: Will Ryder believe her—or the friend who wants her gone?",
+    cliffhanger: "One lie sends Ryder running.",
   },
   {
     id: "S2",
     title: "S2 – The Villain Era<br />(Sep 2023–Mar 2024)",
     description:
-      "A carousel of rebounds and a ten-day Mediterranean cruise. Social media warfare escalates: strategic blocking, like-button manipulation, story surveillance. Then a serendipitous encounter gives her one last glimpse of the past.",
+      "Roxy tries to move on while Ryder cycles back into a previous relationship already collapsing under its own toxicity. Even with a protection order in place, the surveillance never really stops. Story views become intelligence gathering. Silence becomes strategy. Every interaction starts feeling loaded. Then he calls.",
     mantra: "The chaos escalates faster than she can reframe it—but Roxy keeps moving. It'll be fine... right?",
-    cliffhanger: "Cliffhanger: Ryder calls on Easter Sunday. Will she answer?",
+    cliffhanger: "She answers anyway.",
   },
   {
     id: "S3",
     title: "S3 – The Reconciliation<br />(Apr–Sep 2024)",
     description:
-      "She does. They reunite, avenge the Season 1 betrayal (phone heists, marina neighbor confrontation: \"IT WAS ME\"), and jet off to St. Thomas. But by summer's end she's hospitalized while he's DJ'ing pool parties—turning her from partner to handler.",
+      "Privately, they're inseparable. Publicly, they're \"just friends.\" The season spirals through luxury trips, emotional whiplash, strategic distance, and increasingly blurred loyalty lines. St. Thomas. A hospitalization back home. A DJ pool party that ends badly.",
     mantra: "She knows better now. She goes back anyway. It'll be fine—because she believes she can handle whatever comes next.",
-    cliffhanger: "Cliffhanger: Will she keep choosing chaos?",
+    cliffhanger: "She keeps mistaking secrecy for safety.",
   },
   {
     id: "S4",
     title: "S4 – The Domestic Season<br />(Oct 2024–Jan 2025)",
     description:
-      "Costa Rica adventure. Matching smart homes across two states. He hangs curtains, replaces every doorknob—building a life while refusing to call her his girlfriend. The winter of domestic bliss becomes his undoing: too easy, too comfortable, too REAL.",
+      "Matching smart homes. Shared routines. Dogs in pajamas. The illusion of permanence. For the first time, it almost feels normal. Which makes what comes next far more dangerous.",
     mantra: "The calm feels earned. Almost convincing. It'll be fine—because not believing that would require stopping.",
-    cliffhanger: "Cliffhanger: They're living like they're married. Too good to last.",
+    cliffhanger: "They stop acting like they're dating and start acting married.",
   },
   {
     id: "S5",
     title: "S5 – The Unraveling<br />(Dec 2024–May 2025)",
     description:
-      "Puppies trap him in NH—he can't travel anymore. Other women appear. The manipulation tactics escalate. Cancun disaster for his birthday—water thrown in his face at dinner. Vegas for her birthday? Suddenly up for debate.",
+      "The cracks stop hiding. Other women appear. Stories stop matching. The manipulation gets harder to explain away. What once felt intoxicating now feels impossible to control.",
     mantra: "The cracks spread faster than the reframes. For the first time, \"it'll be fine\" sounds less like confidence and more like a gamble.",
-    cliffhanger: "Cliffhanger: Will he go?",
+    cliffhanger: "For the first time, she wonders if love and chaos have become the same thing.",
   },
   {
     id: "S6",
     title: "S6 – The Breakdown<br />(May–Oct 2025)",
     description:
-      "This season starts with a SWAT team, an arrest, and ends with a courtroom encounter that changes everything. It's the point of no return, where chaos turns into consequence and the story can't rewind.",
+      "The season begins with a SWAT team and ends with a courtroom. Public collapse replaces private dysfunction. The consequences become impossible to contain. For the first time, optimism isn't enough to save her.",
     mantra: "Roxy keeps moving forward—but this time, optimism isn't enough. It'll be fine... until it isn't.",
-    cliffhanger: "Cliffhanger: She meets him for the first time. He's hot AF.",
+    cliffhanger: "She finally sees him clearly.",
     hoverText: "This is where it all implodes. For him.",
   },
   {
     id: "S7",
     title: "S7 – The New Beginning<br />(Oct–Nov 2025)",
     description:
-      "Dating the prosecutor looked like the answer—stable, successful, wildly transparent. But behind closed doors, he crossed lines that can't be uncrossed. No single person has all the pieces. What looks like resolution is actually the final misdirection.",
+      "After years of chaos, Roxy tries something entirely different: a powerful, intelligent man who offers structure, consistency, and control. At first, it feels safer. Then the control stops feeling metaphorical. What begins as stability slowly slides into psychological dominance, rigid expectations, and a version of intimacy that starts looking less like love and more like ownership.",
     mantra: "This time, \"it'll be fine\" isn't reassurance. It's assessment.",
-    cliffhanger: "Cliffhanger: What do you do when the safe choice was the dangerous one?",
+    cliffhanger: "The safest man in the room may be the scariest one yet.",
   },
   {
     id: "S8",
     title: "S8 – The Empire<br />(NOV 2025 – FEB 2026)",
     description:
-      "Flashbacks reveal what built Roxy: chaotic childhood, loss, relentless forward motion. Roxy is grinding. The grind isn't paying the bills yet. She's building alone. The empire is real. The runway isn't. Roxy is heading for financial ruin.",
+      "Roxy throws herself completely into building a future that no longer depends on anyone else. The businesses multiply. The workload becomes relentless. The image looks successful from the outside. Behind the scenes, the money isn't coming fast enough and financial collapse starts creeping closer. Right when she's running out of options, the phone rings.",
     mantra: "Roxy keeps going. It'll be fine — even when the math says otherwise.",
-    cliffhanger: "It looks like she made it. The empire knows otherwise. Then the phone rings.",
+    cliffhanger: "This time, he says he wants to help.",
   },
   {
     id: "S9",
     title: "S9 – THE RETURN<br />(MAR–MAY 2026)",
     description:
-      "He calls. She picks up. Twelve weeks of reconciliation — until he tries to push her into a throuple with a woman with two pending assault charges. He'd promised to keep her safe. He didn't.",
+      "He calls. She answers. What begins as reconciliation turns into a blurred domestic arrangement involving his ex-girlfriend — a woman already facing recent assault charges — collapsing boundaries, and a promise that should never have been broken. When violence enters the home, the central question of the series changes: was he ever protecting her at all?",
     mantra: "This time, \"it'll be fine\" isn't a mantra. It's a verdict.",
-    cliffhanger: "The right person walked out. The wrong one stayed.",
+    cliffhanger: "The wrong person stayed.",
     comingSoon: true,
   },
 ];
@@ -286,7 +285,7 @@ export default function SeriesOverviewPage() {
             letterSpacing: "0.03em",
           }}
         >
-          Bad Ideas. Bigger Adventures.
+          Bad ideas. Bigger adventures.
         </p>
 
         {/* Interrupt line */}
@@ -309,7 +308,7 @@ export default function SeriesOverviewPage() {
             color: "#d1d5db",
           }}
         >
-          Building connection through FaceTime. Story views as surveillance. Leaving someone on unread as a power move. A nine-season series based on the true story of a 50-year-old tech consultant caught in a two-year "just friends" situationship — from the yacht where it started to the SWAT team that ended it. She walks away. Builds something real. Then he calls again. And the story she thought she'd finished gets one more chapter she didn't see coming. This one ends the way it has to.
+          A woman rebuilding her life gets pulled into a two-year relationship built on yacht culture, blurred boundaries, emotional surveillance, and modern communication warfare. FaceTime becomes intimacy. Story views become intelligence gathering. Leaving someone on unread becomes punishment. What begins as escape spirals into obsession, manipulation, public collapse, and a final betrayal disguised as love. A nine-season series based on the true story of a woman who keeps trying to leave — and a man who keeps calling her back.
         </p>
 
         {/* CTA Buttons */}
