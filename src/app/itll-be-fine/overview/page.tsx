@@ -64,19 +64,19 @@ const seasons = [
   },
   {
     id: "S8",
-    title: "S8 – The Empire",
+    title: "S8 – The Empire<br />(NOV 2025 – FEB 2026)",
     description:
-      "The season opens with the SAME WORDS as the Pilot—full circle. Flashbacks reveal what built Roxy: chaotic childhood, loss, relentless forward motion. She builds the empire first — the part that makes the final outcome possible.",
-    mantra: "What looks like the ending isn't the end. The empire was never the endgame. It was the prerequisite.",
-    cliffhanger: "Ending: Despite the chaos, Roxy lands on top. She always does. It looks like the ending. It isn't.",
+      "Flashbacks reveal what built Roxy: chaotic childhood, loss, relentless forward motion. Roxy is grinding. The grind isn't paying the bills yet. She's building alone. The empire is real. The runway isn't. Roxy is heading for financial ruin.",
+    mantra: "Roxy keeps going. It'll be fine — even when the math says otherwise.",
+    cliffhanger: "It looks like she made it. The empire knows otherwise. Then the phone rings.",
   },
   {
     id: "S9",
-    title: "S9 – The Finale (Coming Soon)",
+    title: "S9 – THE RETURN<br />(MAR–MAY 2026)",
     description:
-      "What looked finished… wasn't. Some endings don't hold.",
-    mantra: "Some stories refuse to stay over.",
-    cliffhanger: "You thought you knew how this ended.",
+      "He calls. She picks up. Twelve weeks of reconciliation — until he tries to push her into a throuple with a woman with two pending assault charges. He'd promised to keep her safe. He didn't.",
+    mantra: "This time, \"it'll be fine\" isn't a mantra. It's a verdict.",
+    cliffhanger: "The right person walked out. The wrong one stayed.",
     comingSoon: true,
   },
 ];
@@ -309,7 +309,7 @@ export default function SeriesOverviewPage() {
             color: "#d1d5db",
           }}
         >
-          Building connection through FaceTime. Story views as surveillance. Leaving someone on unread as a power move. A nine-season series based on the true story of a 50-year-old tech consultant caught in a two-year "just friends" situationship—from the yacht where it started to the SWAT team that ended it. When the chaos clears, she walks away and builds something real. It looks like the ending. It isn't.
+          Building connection through FaceTime. Story views as surveillance. Leaving someone on unread as a power move. A nine-season series based on the true story of a 50-year-old tech consultant caught in a two-year "just friends" situationship — from the yacht where it started to the SWAT team that ended it. She walks away. Builds something real. Then he calls again. And the story she thought she'd finished gets one more chapter she didn't see coming. This one ends the way it has to.
         </p>
 
         {/* CTA Buttons */}
