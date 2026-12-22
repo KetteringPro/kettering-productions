@@ -20,6 +20,14 @@ const VALID_PASSWORDS: Record<string, string> = {
   parkfine2026: "Park & Fine",
   mrcent2026: "MRC Entertainment",
   foliolit2026: "Folio Lit",
+  district2026: "The District",
+  weedroad2026: "Weed Road Pictures",
+  madisonwells2026: "Madison Wells Media",
+  gotham2026: "The Gotham Group",
+  ent3602026: "Entertainment 360",
+  sony2026: "Sony Pictures",
+  platformone2026: "Platform One Media",
+  unanimous2026: "Unanimous Media",
   queenchristy2026: "Kettering Productions (Internal)",
   // Add more as needed
 };
