@@ -17,16 +17,33 @@ export default function RequestAccessPage() {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
+  const [sending, setSending] = useState(false);
+  const [sendError, setSendError] = useState("");
+
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    
-    // For now, this opens an email. You can replace with a form service like Formspree, Netlify Forms, etc.
-    const subject = encodeURIComponent(`Script Access Request: ${formData.company}`);
-    const body = encodeURIComponent(
-      `Name: ${formData.name}\nEmail: ${formData.email}\nCompany: ${formData.company}\nRole: ${formData.role}\n\nReason for Access:\n${formData.reason}`
-    );
-    window.location.href = `mailto:christy@ketteringproductions.com?subject=${subject}&body=${body}`;
-    setSubmitted(true);
+    setSending(true);
+    setSendError("");
+    try {
+      const body = new URLSearchParams({
+        "form-name": "script-access-request",
+        "bot-field": "",
+        ...formData,
+      }).toString();
+      const res = await fetch("/__forms.html", {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body,
+      });
+      if (!res.ok) throw new Error(String(res.status));
+      setSubmitted(true);
+    } catch {
+      setSendError(
+        "Something went wrong sending your request. Please email christy@ketteringproductions.com directly."
+      );
+    } finally {
+      setSending(false);
+    }
   };
 
   if (submitted) {
@@ -54,8 +71,7 @@ export default function RequestAccessPage() {
             Request Submitted
           </h1>
           <p style={{ color: "#9ca3af", marginBottom: "1.5rem" }}>
-            Thank you for your interest. Your email client should have opened with a pre-filled message.
-            If it didn&apos;t, please email directly at{" "}
+            Thank you for your interest. Your request has been sent. Questions? Email{" "}
             <a href="mailto:christy@ketteringproductions.com" style={{ color: "#fecdd3" }}>
               christy@ketteringproductions.com
             </a>
@@ -295,6 +311,7 @@ export default function RequestAccessPage() {
 
           <button
             type="submit"
+            disabled={sending}
             style={{
               width: "100%",
               padding: "0.75rem 1rem",
@@ -309,8 +326,11 @@ export default function RequestAccessPage() {
               cursor: "pointer",
             }}
           >
-            Submit Request
+            {sending ? "Sending..." : "Submit Request"}
           </button>
+          {sendError && (
+            <p style={{ marginTop: "0.75rem", color: "#fca5a5", fontSize: "0.8rem" }}>{sendError}</p>
+          )}
         </form>
 
         <p
